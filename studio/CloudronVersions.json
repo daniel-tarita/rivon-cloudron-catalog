@@ -144,6 +144,54 @@
             "creationDate": "Thu, 10 Dec 2026 17:27:22 GMT",
             "ts": "Thu, 10 Dec 2026 17:27:22 GMT",
             "publishState": "published"
+        },
+        "1.0.2": {
+            "manifest": {
+                "id": "com.tdsoft.rivon.studio",
+                "title": "Rivon Studio",
+                "author": "TdSoft",
+                "description": "Website server for editing, administering, and publishing Rivon content.",
+                "tagline": "Publish with Rivon",
+                "version": "1.0.2",
+                "minBoxVersion": "10.0.0",
+                "healthCheckPath": "/api/v1/health",
+                "httpPort": 3010,
+                "httpPorts": {
+                    "STUDIO_ADMIN_DOMAIN": {
+                        "title": "Administrator domain",
+                        "description": "Dedicated HTTPS domain for the Studio administrator interface.",
+                        "containerPort": 3010,
+                        "defaultValue": "studio"
+                    }
+                },
+                "addons": {
+                    "localstorage": {},
+                    "postgresql": {},
+                    "sendmail": {}
+                },
+                "postInstallMessage": "The first start generates unique production keys in `/app/data/rivon.env`. Existing keys survive updates. You can edit the file using this app's Cloudron File Manager (top right), then restart the app. Keep it private and backed up; do not delete or empty keys in a running installation.",
+                "manifestVersion": 2,
+                "website": "https://rivon.io",
+                "packageUrl": "https://rivon.io",
+                "packagerName": "TdSoft",
+                "packagerUrl": "https://rivon.io",
+                "iconUrl": "https://raw.githubusercontent.com/daniel-tarita/rivon-cloudron-catalog/main/studio/icon.svg",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/daniel-tarita/rivon-cloudron-catalog/main/studio/preview.svg"
+                ],
+                "tags": [
+                    "cms",
+                    "websites",
+                    "publishing"
+                ],
+                "changelog": "* Load configured data types in Builder and live form previews.",
+                "contactEmail": "support@rivon.io",
+                "memoryLimit": 536870912,
+                "dockerImage": "ghcr.io/daniel-tarita/rivon/studio-app:1.0.2@sha256:e3978d7ec15be01975c41c3176127ba988e06461c452315ba25d5f28ea871a3d"
+            },
+            "creationDate": "Fri, 11 Dec 2026 11:58:24 GMT",
+            "ts": "Fri, 11 Dec 2026 11:58:24 GMT",
+            "publishState": "published"
         }
     }
 }
