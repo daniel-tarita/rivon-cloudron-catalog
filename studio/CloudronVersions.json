@@ -192,6 +192,54 @@
             "creationDate": "Fri, 11 Dec 2026 11:58:24 GMT",
             "ts": "Fri, 11 Dec 2026 11:58:24 GMT",
             "publishState": "published"
+        },
+        "1.0.3": {
+            "manifest": {
+                "id": "com.tdsoft.rivon.studio",
+                "title": "Rivon Studio",
+                "author": "TdSoft",
+                "description": "Website server for editing, administering, and publishing Rivon content.",
+                "tagline": "Publish with Rivon",
+                "version": "1.0.3",
+                "minBoxVersion": "10.0.0",
+                "healthCheckPath": "/api/v1/health",
+                "httpPort": 3010,
+                "httpPorts": {
+                    "STUDIO_ADMIN_DOMAIN": {
+                        "title": "Administrator domain",
+                        "description": "Dedicated HTTPS domain for the Studio administrator interface.",
+                        "containerPort": 3010,
+                        "defaultValue": "studio"
+                    }
+                },
+                "addons": {
+                    "localstorage": {},
+                    "postgresql": {},
+                    "sendmail": {}
+                },
+                "postInstallMessage": "The first start generates unique production keys in `/app/data/rivon.env`. Existing keys survive updates. You can edit the file using this app's Cloudron File Manager (top right), then restart the app. Keep it private and backed up; do not delete or empty keys in a running installation.",
+                "manifestVersion": 2,
+                "website": "https://rivon.io",
+                "packageUrl": "https://rivon.io",
+                "packagerName": "TdSoft",
+                "packagerUrl": "https://rivon.io",
+                "iconUrl": "https://raw.githubusercontent.com/daniel-tarita/rivon-cloudron-catalog/main/studio/icon.svg",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/daniel-tarita/rivon-cloudron-catalog/main/studio/preview.svg"
+                ],
+                "tags": [
+                    "cms",
+                    "websites",
+                    "publishing"
+                ],
+                "changelog": "* Use consistent browser titles across Studio, public pages, and availability pages.",
+                "contactEmail": "support@rivon.io",
+                "memoryLimit": 536870912,
+                "dockerImage": "ghcr.io/daniel-tarita/rivon/studio-app:1.0.3@sha256:47767c7f82fc3c4ff0cbed5e7794afc717e92f94c4930068d7dc03a130ec8539"
+            },
+            "creationDate": "Fri, 11 Dec 2026 14:19:56 GMT",
+            "ts": "Fri, 11 Dec 2026 14:19:56 GMT",
+            "publishState": "published"
         }
     }
 }
